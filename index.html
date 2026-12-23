@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De semilla a sandía — Embarazo semana a semana</title>
+<meta name="description" content="¿De qué tamaño está tu bebé esta semana? De una semilla de amapola a una sandía: tarjeta visual de tu embarazo semana a semana, fecha probable de parto, hitos y lista de compras. Sin cuenta, tus datos solo viven en tu celular.">
+<link rel="canonical" href="https://TU-DOMINIO-AQUI.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="De semilla a sandía — Embarazo semana a semana">
+<meta property="og:description" content="El tamaño de tu bebé comparado con una fruta, semana a semana. Tarjeta lista para compartir, sin cuenta y sin leer mucho.">
+<meta property="og:url" content="https://TU-DOMINIO-AQUI.workers.dev/">
+<meta property="og:locale" content="es_MX">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍉</text></svg>">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"De semilla a sandía","alternateName":"Embarazo semana a semana","inLanguage":"es-MX","url":"https://TU-DOMINIO-AQUI.workers.dev/"}
+</script>
+</head>
+<body>
+<header class="cabecera">
+  <div class="logo">🌱🍉</div>
+  <h1>De semilla a sandía</h1>
+  <p class="subtitulo">Embarazo semana a semana</p>
+</header>
+
+<main>
+  <!-- Casilla 2: entrada por tres caminos -->
+  <section id="entrada" class="panel">
+    <h2>¿En qué semana vas?</h2>
+    <div class="caminos" role="tablist" aria-label="Cómo quieres calcular">
+      <button type="button" class="camino" data-camino="regla" aria-selected="true">📅<span>Mi última regla</span></button>
+      <button type="button" class="camino" data-camino="semana" aria-selected="false">🤰<span>Ya sé mi semana</span></button>
+      <button type="button" class="camino" data-camino="fecha" aria-selected="false">🗓️<span>Mi fecha probable</span></button>
+    </div>
+
+    <form id="form-regla" class="form-camino">
+      <label for="fecha-regla">Primer día de tu última regla</label>
+      <input type="date" id="fecha-regla" required>
+      <button type="submit" class="boton-grande">Ver mi tarjeta 🍉</button>
+    </form>
+
+    <form id="form-semana" class="form-camino" hidden>
+      <label for="num-semana">Tu semana actual</label>
+      <div class="semana-picker">
+        <button type="button" id="semana-menos" aria-label="Semana anterior">−</button>
+        <output id="num-semana" aria-live="polite">20</output>
+        <button type="button" id="semana-mas" aria-label="Semana siguiente">+</button>
+      </div>
+      <button type="submit" class="boton-grande">Ver mi tarjeta 🍉</button>
+    </form>
+
+    <form id="form-fecha" class="form-camino" hidden>
+      <label for="fecha-probable">Fecha probable de parto que te dieron</label>
+      <input type="date" id="fecha-probable" required>
+      <button type="submit" class="boton-grande">Ver mi tarjeta 🍉</button>
+    </form>
+
+    <p id="error-entrada" class="error" role="alert" hidden></p>
+    <p class="nota-privacidad">🔒 Todo se calcula en tu celular. Tu fecha no se manda a ningún servidor.</p>
+    <label class="guardar"><input type="checkbox" id="guardar-datos" checked> Guardar en mi celular para regresar cada semana</label>
+  </section>
+
+  <!-- Casilla 3: tarjeta de la semana -->
+  <section id="resultado" hidden>
+    <article class="tarjeta" id="tarjeta" aria-live="polite">
+      <p class="tarjeta-semana">Semana <span id="t-semana">20</span></p>
+      <div class="tarjeta-emoji" id="t-emoji">🍌</div>
+      <p class="tarjeta-fruta">Tu bebé es como <strong id="t-fruta">un plátano</strong></p>
+      <p class="tarjeta-medidas" id="t-medidas">25,6 cm · 300 g aprox.</p>
+      <div class="progreso" aria-hidden="true"><div class="progreso-barra" id="t-progreso"></div></div>
+      <p class="tarjeta-faltan" id="t-faltan">Faltan 140 días</p>
+      <p class="tarjeta-fecha" id="t-fecha">Fecha probable: 11 de mayo de 2027</p>
+      <div class="tarjeta-bloque">
+        <h3>Esta semana tu bebé…</h3>
+        <ul id="t-cosas"></ul>
+      </div>
+      <div class="tarjeta-bloque consejos">
+        <h3>Para ti, mamá 💛</h3>
+        <ul id="t-consejos"></ul>
+      </div>
+      <p class="aviso-medico">Las medidas son promedio: cada bebé crece a su ritmo. Esta página es orientativa y <strong>no sustituye a tu doctor</strong>. Ante cualquier señal que te preocupe, ve con tu doctor.</p>
+    </article>
+
+    <div class="nav-semanas">
+      <button type="button" id="ver-anterior">← Semana anterior</button>
+      <button type="button" id="ver-siguiente">Semana siguiente →</button>
+    </div>
+    <p id="nota-medicion" class="nota-medicion" hidden>📏 ¿Por qué el tamaño salta de la semana 19 a la 20? Antes se mide de la cabeza a la colita; desde la semana 20, de la cabeza a los pies. No es un error: cambió la forma de medir.</p>
+
+    <!-- Casilla 4: compartir -->
+    <div class="acciones">
+      <button type="button" class="boton-grande" id="btn-compartir">📲 Compartir mi tarjeta</button>
+      <button type="button" class="boton-secundario" id="btn-descargar">⬇️ Descargar imagen</button>
+      <button type="button" class="boton-secundario" id="btn-album">🖨️ Álbum imprimible (40 tarjetas)</button>
+    </div>
+    <canvas id="lienzo" width="1080" height="1350" hidden></canvas>
+  </section>
+
+  <!-- Casilla 7: hueco de anuncio (AdSense sin activar). Nunca tapa la tarjeta.
+       Para activarlo: pega aquí el código de tu bloque de AdSense y borra el texto. -->
+  <aside class="ad-slot" aria-label="Espacio reservado para anuncio">
+    <span>Espacio reservado para anuncio</span>
+  </aside>
+
+  <!-- Casilla 5: línea de hitos -->
+  <section id="hitos" class="panel" hidden>
+    <h2>Tu camino 🛤️</h2>
+    <ol class="linea-hitos" id="lista-hitos"></ol>
+    <p class="nota">Las ecografías y estudios son orientativos: <strong>tu doctor decide</strong> cuáles necesitas y cuándo.</p>
+  </section>
+
+  <!-- Casilla 6: compras por trimestre -->
+  <section id="compras" class="panel">
+    <h2>Lista de compras 🧺</h2>
+    <p class="nota">Tacha lo que ya tienes. Se guarda solo en tu celular. Algunos artículos tendrán enlace de compra: si compras desde ahí, la página gana una comisión sin que te cueste más.</p>
+    <div id="lista-compras"></div>
+  </section>
+
+  <!-- Casilla 4: álbum imprimible -->
+  <section id="album" class="panel" hidden>
+    <h2>Tu álbum: de semilla a sandía 🍉</h2>
+    <p class="nota no-imprimir">Toca el botón y elige «Guardar como PDF» o imprimir. Salen las 40 tarjetas.</p>
+    <button type="button" class="boton-grande no-imprimir" id="btn-imprimir">🖨️ Imprimir / guardar PDF</button>
+    <div id="album-tarjetas"></div>
+  </section>
+
+  <section class="panel borrar">
+    <button type="button" class="boton-borrar" id="btn-borrar">🗑️ Borrar todo lo guardado en mi celular</button>
+    <p id="borrado-ok" class="nota" hidden>Listo, se borró todo. ✅</p>
+  </section>
+</main>
+
+<footer>
+  <p>🌱🍉 De semilla a sandía — Embarazo semana a semana</p>
+  <nav>
+    <a href="acerca-de.html">Acerca de</a> ·
+    <a href="privacidad.html">Privacidad</a> ·
+    <a href="terminos.html">Términos</a> ·
+    <a href="semana-20.html">Semana 20</a>
+  </nav>
+  <p class="nota">Información orientativa. No sustituye la consulta con tu doctor.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

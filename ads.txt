@@ -1,0 +1,3 @@
+# Plantilla de ads.txt — AdSense todavia no esta activado.
+# Cuando AdSense apruebe el sitio, reemplaza esta linea con la tuya, por ejemplo:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0

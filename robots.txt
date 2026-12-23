@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://TU-DOMINIO-AQUI.workers.dev/sitemap.xml
