@@ -1,41 +1,26 @@
 # De semilla a sandía — Embarazo semana a semana
 
-Segunda página monetizable de E. Estructura aprobada casilla por casilla el 2026-12-22
-(`estructura-de-semilla-a-sandia.md`). Sitio estático sin servidor: todo se calcula en
-el celular de la visitante y ningún dato sale de ahí.
+En línea: https://de-semilla-a-sandia.contacto-rutea-mx.workers.dev
+Correo del proyecto: contacto.desemillaasandia.mx@gmail.com
 
-## Publicar (igual que Rutea, gratis)
-1. Crea un correo solo para este proyecto y reemplaza `[correo del proyecto]` en
-   `privacidad.html`, `terminos.html` y `acerca-de.html`.
-2. Sube los archivos a un repositorio nuevo de GitHub y conéctalo a Cloudflare
-   (Workers, assets estáticos; ya trae `wrangler.jsonc`).
-3. Cuando tengas la dirección real, reemplaza el marcador
-   `https://TU-DOMINIO-AQUI.workers.dev` en: `index.html` (canonical y Open Graph),
-   `robots.txt`, y la constante `DOMINIO` en `generar.py`; luego corre
-   `python3 generar.py` para regenerar `sitemap.xml` y las páginas `semana-N.html`,
-   y vuelve a subir.
-4. Registra el sitio en Search Console y manda `sitemap.xml`.
-5. AdSense cuando indexe: pega tu bloque en el hueco `.ad-slot` de `index.html`
-   (nunca tapa la tarjeta) y pon tu línea real en `ads.txt`. Ojo: al activar
-   AdSense hay que abrir la política de seguridad de `_headers` para los dominios
-   de Google, igual que se hizo en Rutea.
+Sitio estático GitHub + Cloudflare. Todo se calcula en el celular de la
+visitante; ningún dato sale de ahí. Diseño por tarjetas/pestañas
+(Inicio/Semana/Hitos/Lista/Álbum), sin emojis: ilustraciones SVG propias.
+Empieza desde el día en que se enteró, preguntando su última regla.
 
-## Pendientes de dinero (sin activar)
-- Enlaces de afiliado: en la lista de compras se ven como «Enlace pendiente»
-  (`data-afiliado="..."` en `app.js`, lista `COMPRAS`). Reemplaza cada marcador
-  por tu enlace real de Amazon Afiliados / Mercado Libre cuando tengas las cuentas.
-- Álbum PDF personalizado de pago: fase 2. Hoy el álbum se imprime/guarda gratis
-  desde el navegador.
+## Actualizar
+Sube los archivos cambiados sobre los mismos nombres en el repositorio
+`RuteaMx/de-semilla-a-sandía` (Add file → Upload files → Commit changes).
+Cloudflare republica solo. Ojo: la app de Cloudflare en GitHub debe tener
+acceso a este repositorio además de `rutea`.
 
-## Editar contenido
-Los datos de las semanas 4–40 viven en `generar.py` (una sola fuente). Edita ahí y
-corre `python3 generar.py`: regenera `data.js`, las 37 páginas `semana-N.html` y
-`sitemap.xml`. No edites `data.js` a mano.
+## Regenerar páginas de semana y sitemap
+`python3 generar.py` (dominio real ya puesto en la constante `DOMINIO`).
 
-## Reglas que no se rompen
-- Sin cuenta, sin servidor: fecha y lista solo en el celular (localStorage), con
-  botón de borrar todo.
-- Consejos generales y cortos; sin diagnóstico ni interpretar síntomas; alarma
-  solo como «ve con tu doctor». Aviso visible de que no sustituye a su doctor.
-- Medidas promedio, frutas con términos de México, casi sin leer, botones grandes.
-- Luna y eclipses y Diseños de uñas quedan guardadas para después.
+## Pendientes
+- Search Console con el correo del proyecto + enviar `sitemap.xml`.
+- AdSense después de indexar: bloque en `.ad-slot` de `index.html` (nunca tapa
+  la tarjeta), línea real en `ads.txt` y abrir la CSP de `_headers` para los
+  dominios de Google.
+- Enlaces de afiliado reales en los marcadores `data-afiliado` de la lista.
+- Álbum PDF personalizado de pago: fase 2.

@@ -3,7 +3,7 @@ const SEMANAS = [
  {
   "semana": 4,
   "fruta": "una semilla de amapola",
-  "emoji": "🌱",
+  "arte": "semilla",
   "cm": 0.1,
   "gramos": null,
   "cosas": [
@@ -19,7 +19,7 @@ const SEMANAS = [
  {
   "semana": 5,
   "fruta": "una semilla de ajonjolí",
-  "emoji": "🌱",
+  "arte": "semilla",
   "cm": 0.2,
   "gramos": null,
   "cosas": [
@@ -35,7 +35,7 @@ const SEMANAS = [
  {
   "semana": 6,
   "fruta": "una lenteja",
-  "emoji": "🫘",
+  "arte": "lenteja",
   "cm": 0.5,
   "gramos": null,
   "cosas": [
@@ -51,7 +51,7 @@ const SEMANAS = [
  {
   "semana": 7,
   "fruta": "un arándano",
-  "emoji": "🫐",
+  "arte": "arandano",
   "cm": 1.0,
   "gramos": 1,
   "cosas": [
@@ -67,7 +67,7 @@ const SEMANAS = [
  {
   "semana": 8,
   "fruta": "una frambuesa",
-  "emoji": "🍓",
+  "arte": "frambuesa",
   "cm": 1.6,
   "gramos": 1,
   "cosas": [
@@ -83,7 +83,7 @@ const SEMANAS = [
  {
   "semana": 9,
   "fruta": "una cereza",
-  "emoji": "🍒",
+  "arte": "cereza",
   "cm": 2.3,
   "gramos": 2,
   "cosas": [
@@ -99,7 +99,7 @@ const SEMANAS = [
  {
   "semana": 10,
   "fruta": "una fresa",
-  "emoji": "🍓",
+  "arte": "fresa",
   "cm": 3.1,
   "gramos": 4,
   "cosas": [
@@ -115,7 +115,7 @@ const SEMANAS = [
  {
   "semana": 11,
   "fruta": "un higo",
-  "emoji": "🫐",
+  "arte": "higo",
   "cm": 4.1,
   "gramos": 7,
   "cosas": [
@@ -131,7 +131,7 @@ const SEMANAS = [
  {
   "semana": 12,
   "fruta": "un limón verde",
-  "emoji": "🍋",
+  "arte": "limon",
   "cm": 5.4,
   "gramos": 14,
   "cosas": [
@@ -147,7 +147,7 @@ const SEMANAS = [
  {
   "semana": 13,
   "fruta": "un durazno chico",
-  "emoji": "🍑",
+  "arte": "durazno",
   "cm": 7.4,
   "gramos": 23,
   "cosas": [
@@ -163,7 +163,7 @@ const SEMANAS = [
  {
   "semana": 14,
   "fruta": "un durazno",
-  "emoji": "🍑",
+  "arte": "durazno",
   "cm": 8.7,
   "gramos": 43,
   "cosas": [
@@ -179,7 +179,7 @@ const SEMANAS = [
  {
   "semana": 15,
   "fruta": "una manzana",
-  "emoji": "🍎",
+  "arte": "manzana",
   "cm": 10.1,
   "gramos": 70,
   "cosas": [
@@ -195,7 +195,7 @@ const SEMANAS = [
  {
   "semana": 16,
   "fruta": "un aguacate",
-  "emoji": "🥑",
+  "arte": "aguacate",
   "cm": 11.6,
   "gramos": 100,
   "cosas": [
@@ -211,7 +211,7 @@ const SEMANAS = [
  {
   "semana": 17,
   "fruta": "una pera",
-  "emoji": "🍐",
+  "arte": "pera",
   "cm": 13.0,
   "gramos": 140,
   "cosas": [
@@ -227,7 +227,7 @@ const SEMANAS = [
  {
   "semana": 18,
   "fruta": "un pimiento morrón",
-  "emoji": "🫑",
+  "arte": "pimiento",
   "cm": 14.2,
   "gramos": 190,
   "cosas": [
@@ -243,7 +243,7 @@ const SEMANAS = [
  {
   "semana": 19,
   "fruta": "un mango",
-  "emoji": "🥭",
+  "arte": "mango",
   "cm": 15.3,
   "gramos": 240,
   "cosas": [
@@ -259,7 +259,7 @@ const SEMANAS = [
  {
   "semana": 20,
   "fruta": "un plátano",
-  "emoji": "🍌",
+  "arte": "platano",
   "cm": 25.6,
   "gramos": 300,
   "cosas": [
@@ -275,7 +275,7 @@ const SEMANAS = [
  {
   "semana": 21,
   "fruta": "una zanahoria",
-  "emoji": "🥕",
+  "arte": "zanahoria",
   "cm": 26.7,
   "gramos": 360,
   "cosas": [
@@ -291,7 +291,7 @@ const SEMANAS = [
  {
   "semana": 22,
   "fruta": "una papaya chica",
-  "emoji": "🍈",
+  "arte": "papaya",
   "cm": 27.8,
   "gramos": 430,
   "cosas": [
@@ -307,7 +307,7 @@ const SEMANAS = [
  {
   "semana": 23,
   "fruta": "una toronja",
-  "emoji": "🍊",
+  "arte": "toronja",
   "cm": 28.9,
   "gramos": 500,
   "cosas": [
@@ -323,7 +323,7 @@ const SEMANAS = [
  {
   "semana": 24,
   "fruta": "un elote",
-  "emoji": "🌽",
+  "arte": "elote",
   "cm": 30.0,
   "gramos": 600,
   "cosas": [
@@ -339,7 +339,7 @@ const SEMANAS = [
  {
   "semana": 25,
   "fruta": "una coliflor",
-  "emoji": "🥦",
+  "arte": "coliflor",
   "cm": 34.6,
   "gramos": 660,
   "cosas": [
@@ -355,7 +355,7 @@ const SEMANAS = [
  {
   "semana": 26,
   "fruta": "una lechuga romana",
-  "emoji": "🥬",
+  "arte": "lechuga",
   "cm": 35.6,
   "gramos": 760,
   "cosas": [
@@ -371,7 +371,7 @@ const SEMANAS = [
  {
   "semana": 27,
   "fruta": "una col",
-  "emoji": "🥬",
+  "arte": "col",
   "cm": 36.6,
   "gramos": 875,
   "cosas": [
@@ -387,7 +387,7 @@ const SEMANAS = [
  {
   "semana": 28,
   "fruta": "una berenjena",
-  "emoji": "🍆",
+  "arte": "berenjena",
   "cm": 37.6,
   "gramos": 1000,
   "cosas": [
@@ -403,7 +403,7 @@ const SEMANAS = [
  {
   "semana": 29,
   "fruta": "una calabaza de Castilla chica",
-  "emoji": "🎃",
+  "arte": "calabaza",
   "cm": 38.6,
   "gramos": 1150,
   "cosas": [
@@ -419,7 +419,7 @@ const SEMANAS = [
  {
   "semana": 30,
   "fruta": "un coco",
-  "emoji": "🥥",
+  "arte": "coco",
   "cm": 39.9,
   "gramos": 1300,
   "cosas": [
@@ -435,7 +435,7 @@ const SEMANAS = [
  {
   "semana": 31,
   "fruta": "una piña chica",
-  "emoji": "🍍",
+  "arte": "pina",
   "cm": 41.1,
   "gramos": 1500,
   "cosas": [
@@ -451,7 +451,7 @@ const SEMANAS = [
  {
   "semana": 32,
   "fruta": "una jícama grande",
-  "emoji": "🍈",
+  "arte": "jicama",
   "cm": 42.4,
   "gramos": 1700,
   "cosas": [
@@ -467,7 +467,7 @@ const SEMANAS = [
  {
   "semana": 33,
   "fruta": "una piña",
-  "emoji": "🍍",
+  "arte": "pina",
   "cm": 43.7,
   "gramos": 1900,
   "cosas": [
@@ -483,7 +483,7 @@ const SEMANAS = [
  {
   "semana": 34,
   "fruta": "un melón cantalupo",
-  "emoji": "🍈",
+  "arte": "melon",
   "cm": 45.0,
   "gramos": 2100,
   "cosas": [
@@ -499,7 +499,7 @@ const SEMANAS = [
  {
   "semana": 35,
   "fruta": "un melón chino",
-  "emoji": "🍈",
+  "arte": "melon",
   "cm": 46.2,
   "gramos": 2400,
   "cosas": [
@@ -515,7 +515,7 @@ const SEMANAS = [
  {
   "semana": 36,
   "fruta": "una lechuga romana grande",
-  "emoji": "🥬",
+  "arte": "lechuga",
   "cm": 47.4,
   "gramos": 2600,
   "cosas": [
@@ -531,7 +531,7 @@ const SEMANAS = [
  {
   "semana": 37,
   "fruta": "un manojo de acelgas",
-  "emoji": "🥬",
+  "arte": "acelga",
   "cm": 48.6,
   "gramos": 2900,
   "cosas": [
@@ -547,7 +547,7 @@ const SEMANAS = [
  {
   "semana": 38,
   "fruta": "una calabaza larga",
-  "emoji": "🎃",
+  "arte": "calabaza",
   "cm": 49.8,
   "gramos": 3100,
   "cosas": [
@@ -563,7 +563,7 @@ const SEMANAS = [
  {
   "semana": 39,
   "fruta": "una sandía chica",
-  "emoji": "🍉",
+  "arte": "sandia",
   "cm": 50.7,
   "gramos": 3300,
   "cosas": [
@@ -579,7 +579,7 @@ const SEMANAS = [
  {
   "semana": 40,
   "fruta": "una sandía",
-  "emoji": "🍉",
+  "arte": "sandia",
   "cm": 51.2,
   "gramos": 3400,
   "cosas": [
